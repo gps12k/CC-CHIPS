@@ -66,9 +66,13 @@ fi
 # ═══════════════════════════════════════════════════════════════════
 model=$(echo "$input" | jq -r '.model // "unknown"')
 case "$model" in
+    *opus*4.8*|*opus-4-8*) model_display="Opus 4.8" ;;
+    *opus*4.7*|*opus-4-7*) model_display="Opus 4.7" ;;
     *opus*4.6*|*opus-4-6*) model_display="Opus 4.6" ;;
     *opus*4.5*|*opus-4-5*) model_display="Opus 4.5" ;;
     *opus*4*|*opus-4*) model_display="Opus 4" ;;
+    *sonnet*4.8*|*sonnet-4-8*) model_display="Sonnet 4.8" ;;
+    *sonnet*4.7*|*sonnet-4-7*) model_display="Sonnet 4.7" ;;
     *sonnet*4.6*|*sonnet-4-6*) model_display="Sonnet 4.6" ;;
     *sonnet*4.5*|*sonnet-4-5*) model_display="Sonnet 4.5" ;;
     *sonnet*4*|*sonnet-4*) model_display="Sonnet 4" ;;
